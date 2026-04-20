@@ -2,6 +2,8 @@
 
 A fully self-contained Python simulation of an industrial **PLC ↔ SCADA** data acquisition stack, built as a portfolio project demonstrating real-world industrial automation concepts.
 
+![Alt text](Scada_dashboard.png)
+
 ```
 ┌───────────────────────────────────────────────────────────────────┐
 │                                                                   │
